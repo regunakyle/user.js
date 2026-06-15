@@ -22,3 +22,6 @@ user_pref("media.peerconnection.video.h264_enabled", true);
 user_pref("services.sync.engine.prefs", false);
 user_pref("signon.rememberSignons", false);
 user_pref("dom.events.asyncClipboard.readText", false);
+user_pref("browser.ml.chat.enabled", true);
+user_pref("browser.ml.chat.hideLocalhost", false);
+user_pref("browser.ml.chat.provider", "https://llama.2406.eleung.me");
