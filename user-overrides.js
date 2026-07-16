@@ -14,11 +14,11 @@ user_pref("browser.safebrowsing.downloads.remote.enabled", true);
 // Non-Arkenfox changes
 user_pref("accessibility.browsewithcaret_shortcut.enabled", false);
 user_pref("accessibility.warn_on_browsewithcaret", false);
-user_pref("general.autoScroll", true);
-user_pref("media.gmp-gmpopenh264.autoupdate", true);
-user_pref("media.gmp-gmpopenh264.enabled", true);
-user_pref("media.gmp-gmpopenh264.provider.enabled", true);
-user_pref("media.peerconnection.video.h264_enabled", true);
+// user_pref("general.autoScroll", true);
+// user_pref("media.gmp-gmpopenh264.autoupdate", true);
+// user_pref("media.gmp-gmpopenh264.enabled", true);
+// user_pref("media.gmp-gmpopenh264.provider.enabled", true);
+// user_pref("media.peerconnection.video.h264_enabled", true);
 user_pref("services.sync.engine.prefs", false);
 user_pref("signon.rememberSignons", false);
 user_pref("dom.events.asyncClipboard.readText", false);
