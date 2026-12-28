@@ -24,4 +24,5 @@ user_pref("signon.rememberSignons", false);
 user_pref("dom.events.asyncClipboard.readText", false);
 user_pref("browser.ml.chat.enabled", true);
 user_pref("browser.ml.chat.hideLocalhost", false);
-user_pref("browser.ml.chat.provider", "https://llama.2406.eleung.me");
+user_pref("browser.ml.chat.provider", "https://llm.1605.eleung.me");
+user_pref("browser.ml.chat.maxLength", 32768);
